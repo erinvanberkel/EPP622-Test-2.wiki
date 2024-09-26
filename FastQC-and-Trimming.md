@@ -23,7 +23,7 @@ I used secure copy to view the fastqc output on my computer since you can't view
     `scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/1_fastqc/\*html .`
 ![image](https://github.com/user-attachments/assets/e6b07a87-ba13-4f5d-bec0-a5a422654159)
 
-Trimming with Skewer
+TRIMMING WITH SKEWER
 
 First, I made a new directory called 2_skewer
 
@@ -43,7 +43,18 @@ Running skewer
          -Q 30 SRR6922236_1 \
          -o SRR6922236_1-trimmed.fastq
 
+Now I want to look at the fastqc to see how it changed after trimming
 
+    fastqc SRR6922236_1-trimmed.fastq
+
+Copying to my computer
+
+     scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/2_skewer/\*html .
+
+
+![image](https://github.com/user-attachments/assets/d4bcd9d2-574e-471b-bb10-a97ca5d618b1)
+
+After trimming, there are 48,942 less reads in the the first sample.
 
 
 
