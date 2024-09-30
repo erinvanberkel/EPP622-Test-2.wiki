@@ -6,7 +6,7 @@ Linking trimmed samples to bwa folder
     ln -s ../2_skewer/SRR6922236_1_trimmed-trimmed.fastq
 
     spack load bwa
-    spack load samtools@1.9%gcc@8.4.1
+    spack load samtools@1.15.1
 
 Performing actual bwa analysis and converting the files to bam format
 
