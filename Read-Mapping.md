@@ -9,6 +9,7 @@ Linking trimmed samples to bwa folder
     spack load samtools@1.9%gcc@8.4.1
 
 Performing actual bwa analysis and converting the files to bam format
+
     bwa mem -t 3 \
     solenopsis_genome_index/solenopsis_invicta_genome.fa.gz \
     SRR6922236_1_trimmed-trimmed.fastq \
@@ -16,10 +17,12 @@ Performing actual bwa analysis and converting the files to bam format
     -o SRR6922236_1_sorted.bam
      
 Pulling out the stats from the output sorted bam to view primary and supplemental mapping numbers
+
     samtools flagstat SRR6922236_1_sorted.bam > SRR6922236_1_sorted.bam.stats
     head SRR6922236_1_sorted.bam.stats
 
 So the percentage of read maps is super high-99.18%. To make this number match the number from the original fastq, I'm using bc. 
+
     spack load bc%gcc@8.4.1
     echo $(cat SRR6922236_1_trimmed-trimmed.fastq | wc -l)/4 | bc
 
