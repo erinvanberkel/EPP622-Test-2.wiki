@@ -17,12 +17,15 @@ Haplotype Caller
 	-bamout SRR6922236_1_sorted_NC_052664.1.RG.realigned.bam \
 	-L NC_052664.1
 
+Calling variants on one sample at a time at chromosome NC_052664.1.
+
 If you want to visualize a few of the variants after the header information to check
 
     grep -v '^##' SRR6922141_1_NC_052664.1.vcf | head -n 5
 
 Count the number of snps and indels
 
+    spack load bcftools
     bcftools view -v snps SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
     bcftools view -v indels SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
 
