@@ -16,3 +16,8 @@ Haplotype Caller
 	-O SRR6922236_1_NC_052664.1.vcf \
 	-bamout SRR6922236_1_sorted_NC_052664.1.RG.realigned.bam \
 	-L NC_052664.1
+
+Count the number of snps and indels
+
+    bcftools view -v snps SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
+    bcftools view -v indels SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
