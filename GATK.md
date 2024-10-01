@@ -19,11 +19,11 @@ Haplotype Caller
 
 Calling variants on one sample at a time at chromosome NC_052664.1.
 
-If you want to visualize a few of the variants after the header information to check
+If you want to visualize a few of the variants after the header information to check.
 
     grep -v '^##' SRR6922141_1_NC_052664.1.vcf | head -n 5
 
-Count the number of snps and indels
+Count the number of snps and indels. Grabbing the SNPs or indels and counting the number of lines.
 
     spack load bcftools
     bcftools view -v snps SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
