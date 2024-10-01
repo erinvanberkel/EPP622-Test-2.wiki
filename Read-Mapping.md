@@ -38,7 +38,7 @@ Add/Replace Read Groups
 	    --RGPL ILLUMINA \
 	    --RGPU SRR6922236_1
 
-Samtools index
+Samtools index of the read groups
 
     spack load samtools@1.15.1
     samtools index SRR6922236_1_sorted.RG.bam
