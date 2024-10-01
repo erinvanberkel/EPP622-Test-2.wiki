@@ -17,7 +17,22 @@ Haplotype Caller
 	-bamout SRR6922236_1_sorted_NC_052664.1.RG.realigned.bam \
 	-L NC_052664.1
 
+If you want to visualize a few of the variants after the header information to check
+
+    grep -v '^##' SRR6922141_1_NC_052664.1.vcf | head -n 5
+
 Count the number of snps and indels
 
     bcftools view -v snps SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
     bcftools view -v indels SRR6922141_1_NC_052664.1.vcf | grep -v "^#" | wc -l
+
+Download files to your computer for IGV visualization
+
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\solenopsis_invicta_genome.fa .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\solenopsis_invicta_genome.fa.fai .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\SRR6922141_1_sorted.RG.bam .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\SRR6922141_1_sorted.RG.bam.bai .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\SRR6922141_1_sorted_NC_052664.1.RG.realigned.bam .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\SRR6922141_1_sorted_NC_052664.1.RG.realigned.bai .
+    scp evanberk@sphinx.ag.utk.edu:/pickett_sphinx/teaching/EPP622_2024/test2/analysis/evanberk/4_gatk/\SRR6922141_1_NC_052664.1.vcf .
+
