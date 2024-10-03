@@ -26,6 +26,7 @@ So the percentage of read maps is super high-99.18%. To make this number match t
     spack load bc%gcc@8.4.1
     echo $(cat SRR6922236_1_trimmed-trimmed.fastq | wc -l)/4 | bc
 
+Then to find the actual percentage of mapped reads you divide the number of reads from flagstat from the number from this command.
 
 Add/Replace Read Groups
 
